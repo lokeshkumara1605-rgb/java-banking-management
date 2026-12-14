@@ -1,0 +1,60 @@
+@startuml
+skinparam classAttributeIconSize 0
+
+interface TransactionOperations {
+  +deposit(amount: double): void
+  +withdraw(amount: double): void
+  +getBalance(): double
+}
+
+abstract class BankAccount {
+  -accountNumber: String
+  -accountHolder: String
+  -balance: double
+  -transactions: List<Transaction>
+  #BankAccount(accountNumber, accountHolder, openingBalance)
+  +getAccountNumber(): String
+  +getAccountHolder(): String
+  +getBalance(): double
+  +deposit(amount: double): void
+  +withdraw(amount: double): void
+  #canWithdraw(amount: double): boolean
+  +getTransactionHistory(): List<Transaction>
+  {abstract} +getAccountType(): String
+}
+
+class SavingsAccount {
+  -minimumBalance: double
+  #canWithdraw(amount: double): boolean
+  +getAccountType(): String
+}
+
+class CurrentAccount {
+  -overdraftLimit: double
+  #canWithdraw(amount: double): boolean
+  +getAccountType(): String
+}
+
+class Transaction {
+  -type: String
+  -amount: double
+  -balanceAfter: double
+  -timestamp: LocalDateTime
+}
+
+class Bank {
+  -accounts: Map<String, BankAccount>
+  +addAccount(account: BankAccount): void
+  +findAccount(accountNumber: String): BankAccount
+  +getAllAccounts(): Collection<BankAccount>
+}
+
+class Main
+
+BankAccount ..|> TransactionOperations
+SavingsAccount --|> BankAccount
+CurrentAccount --|> BankAccount
+BankAccount "1" *-- "0..*" Transaction
+Bank "1" o-- "0..*" BankAccount
+Main ..> Bank
+@enduml

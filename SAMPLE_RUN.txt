@@ -1,0 +1,57 @@
+========================================
+       JAVA BANKING MANAGEMENT SYSTEM
+========================================
+
+--------------- MAIN MENU ---------------
+1. Create account
+2. Deposit money
+3. Withdraw money
+4. Check balance
+5. View transaction history
+6. List all accounts
+0. Exit
+-----------------------------------------
+Choose an option: Account number: 
+------ ACCOUNT DETAILS ------
+Account type   : Savings
+Account number : SA1001
+Account holder : Demo User
+Balance        : ₹5000.00
+-----------------------------
+
+--------------- MAIN MENU ---------------
+1. Create account
+2. Deposit money
+3. Withdraw money
+4. Check balance
+5. View transaction history
+6. List all accounts
+0. Exit
+-----------------------------------------
+Choose an option: Account number: Deposit amount: ₹Deposit successful. New balance: ₹5250.00
+
+--------------- MAIN MENU ---------------
+1. Create account
+2. Deposit money
+3. Withdraw money
+4. Check balance
+5. View transaction history
+6. List all accounts
+0. Exit
+-----------------------------------------
+Choose an option: Account number: 
+------ TRANSACTION HISTORY ------
+OPENING      ₹   5000.00 | Balance: ₹   5000.00 | 14-12-2026 12:19:21
+DEPOSIT      ₹    250.00 | Balance: ₹   5250.00 | 14-12-2026 12:19:21
+---------------------------------
+
+--------------- MAIN MENU ---------------
+1. Create account
+2. Deposit money
+3. Withdraw money
+4. Check balance
+5. View transaction history
+6. List all accounts
+0. Exit
+-----------------------------------------
+Choose an option: Thank you for using the Banking Management System.
